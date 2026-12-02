@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 540" width="1064" height="540" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker></defs>
+<rect width="1064" height="540" rx="14" fill="#ffffff"/>
+<text x="32" y="44" font-size="24" font-weight="700" fill="#1f2933">Reference implementation: two names in every call</text>
+<text x="32" y="72" font-size="15" fill="#52606d">Delegated mode. Each hop swaps its token for one that names the person and the agent, for one API, for five minutes.</text>
+<text x="749" y="112" font-size="13" font-weight="700" fill="#166534" text-anchor="middle" letter-spacing="0.06em">THE OWNER DECIDES</text>
+<rect x="24" y="150" width="96" height="72" rx="12" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="2"/>
+<text x="72.0" y="182.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Priya</text>
+<text x="72.0" y="201.5" font-size="12.5" fill="#52606d" text-anchor="middle">employee</text>
+<line x1="120" y1="186" x2="156" y2="186" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="160" y="150" width="116" height="72" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="218.0" y="182.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Agent</text>
+<text x="218.0" y="201.5" font-size="12.5" fill="#52606d" text-anchor="middle">acts for Priya</text>
+<line x1="276" y1="186" x2="390" y2="186" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<text x="333" y="166" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="400">Priya,</text>
+<text x="333" y="181" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="400">via assistant</text>
+<rect x="394" y="150" width="150" height="72" rx="12" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="2"/>
+<text x="469.0" y="182.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">HR MCP server</text>
+<text x="469.0" y="201.5" font-size="12.5" fill="#52606d" text-anchor="middle">no access rules</text>
+<line x1="544" y1="176" x2="652" y2="154" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<text x="602" y="177" font-size="11" fill="#52606d" text-anchor="middle" font-weight="400">Priya, via</text>
+<text x="602" y="192" font-size="11" fill="#52606d" text-anchor="middle" font-weight="400">assistant → hr-mcp</text>
+<line x1="544" y1="198" x2="652" y2="224" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="656" y="122" width="186" height="58" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+<text x="749.0" y="147.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">HR API</text>
+<text x="749.0" y="166.5" font-size="12.5" fill="#52606d" text-anchor="middle">own bonus, unless HR</text>
+<rect x="656" y="198" width="186" height="58" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+<text x="749.0" y="223.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Payroll adapter</text>
+<text x="749.0" y="242.5" font-size="12.5" fill="#52606d" text-anchor="middle">own bank details only</text>
+<line x1="842" y1="227" x2="874" y2="227" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="878" y="198" width="150" height="58" rx="12" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="2"/>
+<text x="953.0" y="223.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Payroll</text>
+<text x="953.0" y="242.5" font-size="12.5" fill="#52606d" text-anchor="middle">legacy: one static key</text>
+<rect x="160" y="300" width="682" height="56" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="501" y="324" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Token service</text>
+<text x="501" y="343" font-size="12.5" fill="#52606d" text-anchor="middle">Token exchange: scope only narrows · the person names who may act for her</text>
+<line x1="218" y1="222" x2="218" y2="296" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<line x1="469" y1="222" x2="469" y2="296" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<text x="226" y="266" font-size="11.5" fill="#1d4ed8" text-anchor="start" font-weight="400">exchange</text>
+<text x="477" y="266" font-size="11.5" fill="#1d4ed8" text-anchor="start" font-weight="400">exchange per call</text>
+<rect x="24" y="410" width="162" height="68" rx="12" fill="#f5f7fa" stroke="#9aa5b1" stroke-width="2"/>
+<text x="105.0" y="440.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Partner IdP</text>
+<text x="105.0" y="459.5" font-size="12.5" fill="#52606d" text-anchor="middle">vouches for a buyer</text>
+<line x1="186" y1="444" x2="222" y2="444" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="226" y="410" width="150" height="68" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="301.0" y="440.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Partner agent</text>
+<text x="301.0" y="459.5" font-size="12.5" fill="#52606d" text-anchor="middle">acts for the buyer</text>
+<line x1="301" y1="410" x2="301" y2="360" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<line x1="376" y1="444" x2="652" y2="444" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<text x="514" y="428" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="400">buyer, via partner-agent · limit 500</text>
+<rect x="656" y="410" width="186" height="68" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="2.5"/>
+<text x="749.0" y="440.5" font-size="15.5" font-weight="700" fill="#1f2933" text-anchor="middle">Orders API</text>
+<text x="749.0" y="459.5" font-size="12.5" fill="#52606d" text-anchor="middle">the buyer's limit</text>
+<text x="32" y="516" font-size="12.5" fill="#52606d">In service-account and borrowed-login modes the agent and the MCP server are the same; only the identity that reaches the APIs changes.</text>
+</svg>

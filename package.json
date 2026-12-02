@@ -1,0 +1,30 @@
+{
+  "name": "agentic-design-zero-trust",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of delegated identity for AI agents: the person and the agent in every call, decided by the API that owns the data.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test \"dist/test/*.test.js\"",
+    "demo": "tsc && node dist/src/demo.js",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "jose": "6.2.18",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "prettier": "3.10.1",
+    "typescript": "7.0.2"
+  }
+}
