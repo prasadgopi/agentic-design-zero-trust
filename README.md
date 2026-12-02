@@ -2,6 +2,8 @@
 
 A reference implementation of delegated identity for AI agents: every call names the person and the agent acting for them, and the API that owns the data decides what the call may do.
 
+It accompanies the article [Zero trust in agentic design](https://pgopi.ca/articles/zero-trust-in-agentic-design/).
+
 ## What is here
 
 ![Architecture: an agent acting for Priya calls an HR MCP server with no access rules; each hop exchanges its token at a token service; the HR API and a payroll adapter in front of legacy payroll decide for the person; a partner agent orders through an orders API that applies the buyer's limit](docs/architecture.svg)
